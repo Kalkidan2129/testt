@@ -12,7 +12,7 @@
     "Marketing",
     "Reporting"
   ],
-  "imageUrl": "https://d2eiog5yno1qk7.cloudfront.net/Final_Dashboard_Step.gif",
+  "imageUrl": "https://app.colaberry.com/app/images/codefileimage.png",
   "stepByStepLink": "#/network/1425/projectsteps",
   "deploymentLink": "https://app.colaberry.com/app/network/tags/525",
   "stepByStepContent": "United States Shoe Sales, 2020-2021\nBOOMIN! Check out the video with the following link: https://www.youtube.com/watch?v=lFdb9wI7WHQ (highlight the link then copy and paste it; it is a very fun video). It is about a teenager (he’s older now) who made MILLIONS selling shoes (sneakers). This video hooked me on the American shoe (sneaker) industry and inspired this project. Watch the video and you too could get hooked. This project delves into shoe (sneakers) sales in the United States from 2021-2022. The project allows a shoe decision maker to dig into the data of America’s shoe sales by brand (most important), by region, by state, by season, and by color. Decision makers are able to see what brands sell well or not depending on variables like location, gender, and color. This dashboard helps answer the questions, who, what, when, and where about shoe sales. Answering those questions helps decision makers conjure up the WHY. The ‘why’ helps improve future sales and allow companies to use assets to scale up sales, keep sales the same, or scale back in order to improve profitability or break even. For example, if sales are lacking for a brand in a region, during a specific season, decision makers can add advertising to increase sales or choose a different path. Checkout this dashboard to better understand the American BILLION dollar shoe (sneaker) industry.\nStep Name:Deployment\nDetailed Instructions:\n\nTo view and be able to play with a live version of the dashboard please locate the Qlik Cloud website link below along with the email login and the password.  After you go to the Qlik Cloud and sign in please locate my project, \"U.S. Shoe Sales, 2020-2021\" and have fun.\n\nThank you for checking out my project!  \n\n_________________________________________________________________________________\nQlik Cloud:  https://colaberry.us.qlikcloud.com/\n\nEmail: Qlik_user@colaberry.com\n\nPassword: Qlik_user1\n\n___________________________________________________________________________________________________________________\n\nInsight: \n\nQlik Cloud Deployment:  https://help.qlik.com/en-US/sense-admin/August2023/Subsystems/DeployAdministerQSE/Content/Sense_DeployAdminister/Multi-Cloud/Deploying-Qlik-Sense-multi-cloud-QCS.htm#:~:text=A%20multi%2Dcloud%20deployment%20allows,a%20platform%20called%20Qlik%20Cloud. \n\nDid you complete the Project?",
@@ -94,13 +94,13 @@
     "category": "Retail Analytics",
     "industry": "Retail",
     "generationSource": "ai",
-    "portfolioSummary": "Developed an interactive dashboard analyzing US shoe sales by brand, region, season, and color to support data-driven retail decisions.",
-    "summary": "This project analyzes United States shoe sales from 2020 to 2021, focusing on brand performance across regions, states, seasons, and colors. It provides decision makers with insights into sales trends by demographics and geography through an interactive QlikSense dashboard. The tool enables strategic adjustments to marketing and inventory to optimize profitability.",
-    "businessProblem": "Retailers and shoe brands face challenges in understanding sales variations by location, season, and consumer preferences, impacting inventory and marketing effectiveness. Without clear insights, companies risk overstocking or underperforming in key markets, reducing profitability. Decision makers need a comprehensive view to identify sales gaps and growth opportunities.",
+    "portfolioSummary": "Developed an interactive dashboard analyzing US shoe sales by brand, region, season, and color to support strategic decision-making.",
+    "summary": "This project analyzes United States shoe sales data from 2020-2021, focusing on brand performance across regions, seasons, and colors. It empowers decision makers to understand sales patterns and optimize marketing and inventory strategies. The dashboard answers key questions about who, what, when, and where sales occur to reveal underlying reasons for trends.",
+    "businessProblem": "Shoe companies face challenges in identifying which brands and products perform well across different regions and seasons. Without clear insights, they risk inefficient marketing spend and inventory mismanagement. This project addresses the need for data-driven decisions to improve sales and profitability in a competitive market.",
     "objectives": [
       "Analyze shoe sales by brand, region, state, season, and color",
-      "Enable decision makers to identify sales trends and gaps",
-      "Support strategic marketing and inventory decisions to improve profitability"
+      "Enable decision makers to identify sales trends and underperforming segments",
+      "Support strategic actions to scale sales or optimize profitability"
     ],
     "tools": [
       "QlikSense",
@@ -111,31 +111,32 @@
     ],
     "skills": [
       "Data analytics",
-      "Sales data interpretation",
-      "Dashboard design",
+      "Sales data analysis",
+      "Dashboard development",
       "Business intelligence reporting",
+      "Data-driven decision support",
       "ETL workflow",
-      "Market segmentation analysis",
-      "Data-driven decision making"
+      "Marketing analytics",
+      "Regional sales analysis"
     ],
     "workflow": [
       "Collect and clean shoe sales data from 2020-2021",
       "Perform ETL to prepare data for analysis",
-      "Design interactive dashboard visualizing sales by multiple dimensions",
+      "Develop interactive QlikSense dashboard with multiple filters",
       "Deploy dashboard on Qlik Cloud for stakeholder access",
-      "Use insights to guide marketing and inventory strategies"
+      "Use insights to guide marketing and inventory decisions"
     ],
     "keyInsights": [
       "Brand sales vary significantly by region and state",
-      "Seasonal trends impact shoe sales volume and preferences",
-      "Color preferences differ across demographics and locations",
-      "Identifying underperforming brands or regions enables targeted marketing"
+      "Seasonal trends impact shoe sales performance",
+      "Color preferences differ by location and gender",
+      "Identifying underperforming segments enables targeted marketing"
     ],
     "businessImpact": [
-      "Improved sales forecasting and inventory management",
-      "Enhanced marketing effectiveness through targeted campaigns",
-      "Increased profitability by optimizing resource allocation"
+      "Improved ability to allocate marketing resources effectively",
+      "Enhanced inventory management based on regional demand",
+      "Increased sales and profitability through data-driven strategies"
     ],
-    "imageUrl": "https://d2eiog5yno1qk7.cloudfront.net/Final_Dashboard_Step.gif"
+    "imageUrl": "https://app.colaberry.com/app/images/codefileimage.png"
   }
 }

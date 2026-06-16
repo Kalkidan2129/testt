@@ -1,6 +1,6 @@
-# Hi, I'm kal 👋
+# Hi, I'm kalkidan 👋
 
-## BI Analyst
+## Power BI Developer
 
 
 ## Skills & Tools
@@ -11,7 +11,7 @@
 
 ## About
 
-I am a data analyst skilled in transforming complex retail sales data into clear, actionable insights using tools like QlikSense for ETL, dashboarding, and reporting. I specialize in creating interactive business intelligence solutions that enable decision makers to explore sales performance by various dimensions such as brand, region, and season, supporting strategic marketing and operational decisions. My work focuses on leveraging data to uncover trends and optimize profitability within dynamic market environments.
+I am a data analyst skilled in transforming complex retail sales data into clear, actionable insights using tools like QlikSense for dashboarding and reporting. My work focuses on enabling decision-makers to understand key sales drivers across multiple dimensions such as brand, region, and season, supporting strategic marketing and operational decisions. Through effective ETL processes and business intelligence techniques, I help organizations optimize performance and profitability by turning raw data into meaningful stories.
 
 ---
 
@@ -22,7 +22,7 @@ I am a data analyst skilled in transforming complex retail sales data into clear
 <tr>
 <td width="45%" align="center" valign="middle">
 
-<img src="https://d2eiog5yno1qk7.cloudfront.net/Final_Dashboard_Step.gif" width="100%" height="220">
+<img src="https://app.colaberry.com/app/images/codefileimage.png" width="100%" height="220">
 
 </td>
 
@@ -31,7 +31,7 @@ I am a data analyst skilled in transforming complex retail sales data into clear
 
 ## United States Shoe Sales, 2020-2021
 
-Built an interactive QlikSense dashboard analyzing U.S.
+Analyzed U.S.
 
  <code>QlikSense</code> <code>Qlik Cloud</code> <code>ETL processes</code>
 
