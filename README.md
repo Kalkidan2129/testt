@@ -5,18 +5,17 @@
 
 ## Skills & Tools
 
-<img src="https://img.shields.io/badge/NexusMax-F2C811?style=for-the-badge&logoColor=white" alt="NexusMax"> <img src="https://img.shields.io/badge/Python-025E8C?style=for-the-badge&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Microsoft%20Fabric-3776AB?style=for-the-badge&logoColor=white" alt="Microsoft Fabric"> <img src="https://img.shields.io/badge/Power%20BI-217346?style=for-the-badge&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/NumPy-FF7A00?style=for-the-badge&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pandas-00A6A6?style=for-the-badge&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Kaggle%20dataset-6A5ACD?style=for-the-badge&logoColor=white" alt="Kaggle dataset"> <img src="https://img.shields.io/badge/Power%20Query-D83B01?style=for-the-badge&logoColor=white" alt="Power Query"> <img src="https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logoColor=white" alt="DAX"> <img src="https://img.shields.io/badge/CSV%2FText%20Data%20Files-025E8C?style=for-the-badge&logoColor=white" alt="CSV/Text Data Files">
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/Power%20Query-025E8C?style=for-the-badge&logoColor=white" alt="Power Query"> <img src="https://img.shields.io/badge/DAX-3776AB?style=for-the-badge&logoColor=white" alt="DAX"> <img src="https://img.shields.io/badge/CSV%2FText%20Data%20Files-217346?style=for-the-badge&logoColor=white" alt="CSV/Text Data Files"> <img src="https://img.shields.io/badge/Data%20Modeling-FF7A00?style=for-the-badge&logoColor=white" alt="Data Modeling"> <img src="https://img.shields.io/badge/Power%20BI%20Data%20Visualization-00A6A6?style=for-the-badge&logoColor=white" alt="Power BI Data Visualization"> <img src="https://img.shields.io/badge/NexusMax-F2C811?style=for-the-badge&logoColor=white" alt="NexusMax"> <img src="https://img.shields.io/badge/Python-025E8C?style=for-the-badge&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/Microsoft%20Fabric-3776AB?style=for-the-badge&logoColor=white" alt="Microsoft Fabric"> <img src="https://img.shields.io/badge/NumPy-FF7A00?style=for-the-badge&logoColor=white" alt="NumPy"> <img src="https://img.shields.io/badge/Pandas-00A6A6?style=for-the-badge&logoColor=white" alt="Pandas"> <img src="https://img.shields.io/badge/Kaggle%20dataset-6A5ACD?style=for-the-badge&logoColor=white" alt="Kaggle dataset">
 
 ---
 
 ## About
 
-I am a data analyst skilled in transforming complex datasets into clear, actionable insights using Python, Power BI, and ETL processes. My work focuses on building robust data foundations and interactive dashboards that support forecasting, performance analysis, and strategic decision-making, particularly within telecommunications and technology sectors. By combining data warehousing, reporting, and machine learning techniques, I help organizations unlock patterns and trends that drive smarter business outcomes.
+I am a data analyst skilled in transforming complex datasets into clear, actionable insights using tools like Power BI. My work focuses on creating dynamic dashboards and reports that support business intelligence and informed decision-making, particularly within telecommunications and technology sectors. I am passionate about leveraging data visualization to reveal trends and patterns that drive strategic growth.
 
 ---
 
 ## Projects
-
 
 <table>
 <tr>
@@ -78,7 +77,6 @@ Analyzed global internet usage trends from 1990 to 2020 by building an interacti
 </table>
 
 <br>
-
 
 ---
 
